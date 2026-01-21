@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Perguntas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Responde aí</h1>
+    <p>É anônimo. Responde na sinceridade.</p>
+
+    <form id="form">
+      <textarea name="q1" placeholder="1) Qual foi sua primeira impressão de mim?" required></textarea>
+      <textarea name="q2" placeholder="2) Me define em 3 palavras" required></textarea>
+      <textarea name="q3" placeholder="3) Qual defeito meu mais te incomoda?" required></textarea>
+      <textarea name="q4" placeholder="4) Qual qualidade minha pouca gente percebe?" required></textarea>
+      <textarea name="q5" placeholder="5) Você confiaria em mim pra algo sério? Por quê?" required></textarea>
+      <textarea name="q6" placeholder="6) Eu mudo dependendo de com quem estou?" required></textarea>
+      <textarea name="q7" placeholder="7) Algo sobre mim que você nunca falou?" required></textarea>
+      <textarea name="q8" placeholder="8) O que eu deveria melhorar?" required></textarea>
+      <textarea name="q9" placeholder="9) Se eu sumisse por um tempo, o que mudaria?" required></textarea>
+
+      <button type="submit">Enviar</button>
+    </form>
+
+    <div id="resultado" class="hidden">
+      <h2>Resposta enviada ✔</h2>
+      <p>Nota final: <strong>10/10 ⭐</strong></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
